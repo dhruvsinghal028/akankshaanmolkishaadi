@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- Source for assets/og-image-delhi.jpg, the WhatsApp preview picture of the ENGLISH invitation (1200 x 630).
+     Keep the names inside the middle 630px: small previews are cropped to a square.
+     See README.md for how to turn this page back into the JPG. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Great+Vibes&family=Montserrat:wght@500&family=Noto+Serif+Devanagari:wght@500&display=swap">
+  <style>
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(ellipse at 50% 45%, #1A6451, #0F4D3F 45%, #08342A);
+      color: #FBF6EA;
+      font-family: "Montserrat", sans-serif;
+      text-align: center;
+    }
+    .border { position: absolute; inset: 20px; border: 2px solid #C6A15B; border-radius: 10px; }
+    .border::after { content: ""; position: absolute; inset: 8px; border: 1px solid rgb(227 203 147 / .5); border-radius: 6px; }
+    .corner { position: absolute; width: 250px; height: 250px; background: url("../assets/svg/floral-corner.svg") center / contain no-repeat; }
+    .tl { top: 34px; left: 34px; }
+    .tr { top: 34px; right: 34px; transform: scaleX(-1); }
+    .bl { bottom: 34px; left: 34px; transform: scaleY(-1); }
+    .br { bottom: 34px; right: 34px; transform: scale(-1); }
+    main { position: relative; width: 630px; }
+    .invocation { margin: 0; font-family: "Noto Serif Devanagari", serif; font-weight: 500; font-size: 30px; line-height: 1.6; color: #E3CB93; }
+    .subtitle { margin: 2px 0 6px; font-size: 19px; font-weight: 500; letter-spacing: .3em; text-transform: uppercase; color: #E3CB93; }
+    .name { margin: 0; font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 104px; line-height: 1.02; }
+    .weds { margin: 2px 0; font-family: "Great Vibes", cursive; font-size: 66px; line-height: 1.1; color: #E3CB93; }
+    .divider { width: 380px; height: 40px; margin: 12px auto 4px; background: url("../assets/svg/divider.svg") center / contain no-repeat; }
+    .date { margin: 0; font-size: 20px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: #E3CB93; }
+  </style>
+</head>
+<body>
+  <div class="border"></div>
+  <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+  <main>
+    <p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+    <p class="subtitle">Wedding Invitation</p>
+    <p class="name">Dr. Akanksha</p>
+    <p class="weds">weds</p>
+    <p class="name">Anmol</p>
+    <div class="divider"></div>
+    <p class="date">15th January 2027 • New Delhi</p>
+  </main>
+</body>
+</html>

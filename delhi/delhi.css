@@ -1,0 +1,124 @@
+/* English typography for the Delhi invitation.
+   Loaded AFTER ../css/*.css, so it changes only this page.
+   Colours, layout, borders and animations all come from the shared files. */
+
+:root {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;   /* names, headings, numerals */
+  --font-body: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif; /* labels, small text */
+  --font-mantra: "Cormorant Garamond", Georgia, serif;                        /* messages, shloka */
+  --font-script: "Great Vibes", "Segoe Script", cursive;                      /* "weds", sign-off */
+  --font-deva: "Noto Serif Devanagari", "Nirmala UI", serif;                  /* only ॥ श्री गणेशाय नमः ॥ */
+
+  --fs-h2: clamp(2.3rem, 9vw, 3.5rem);
+  --lh-display: 1.15;
+  --lh-body: 1.7;
+}
+
+body { font-variant-numeric: lining-nums; font-size: .95rem; }
+
+/* Cormorant is light at weight 400, so headings use 600 */
+h1, h2, h3, .hero-name, .env-card-name, .count-num, .heart-value, .closing-names,
+.brand, .env-seal, .fallback-names {
+  font-weight: 600;
+  font-synthesis: none;
+}
+
+/* ---------- Small caps-style labels ---------- */
+.eyebrow {
+  font-size: clamp(.6rem, 2.9vw, .72rem);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  white-space: nowrap;   /* e.g. "15th January 2027 • New Delhi" stays on one line */
+}
+.eyebrow::before, .eyebrow::after { flex-basis: 2rem; min-width: .25rem; }
+
+.title { line-height: 1.12; margin-top: var(--sp-3); }
+.section-intro { font-size: .9rem; }
+.lead {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.3rem, 5vw, 1.55rem);
+  line-height: 1.55;
+}
+
+/* ---------- Header and menu ---------- */
+.brand { font-size: 1.75rem; }
+.nav-list a { font-size: .85rem; letter-spacing: .06em; }
+@media (min-width: 1024px) {
+  .nav-list a { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; padding: 0 var(--sp-3); }
+}
+
+/* ---------- Envelope ---------- */
+.env-card-sub { font-size: clamp(.55rem, 2.4vw, .66rem); letter-spacing: .22em; text-transform: uppercase; line-height: 1.8; }
+.env-card-name { font-size: clamp(1.7rem, 8.6vw, 2.4rem); line-height: 1.1; }
+.env-card-and { font-family: var(--font-script); font-style: normal; font-size: 1.7rem; line-height: 1.2; }
+.env-seal { font-size: 1.6rem; }
+.intro-hint { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; }
+
+/* ---------- 1. Home ---------- */
+.hero-invocation {
+  font-family: var(--font-deva);
+  font-weight: 500;
+  font-size: clamp(1.1rem, 4.8vw, 1.4rem);
+}
+.hero-name {
+  font-size: clamp(3.1rem, min(15.5vw, 10vh), 5.8rem);
+  line-height: 1.05;
+}
+.hero-parents { font-size: .78rem; letter-spacing: .02em; line-height: 1.6; margin-top: var(--sp-1); }
+.hero-and {
+  font-family: var(--font-script);
+  font-style: normal;
+  font-size: clamp(2.6rem, 12vw, 3.6rem);
+  line-height: 1.1;
+  margin: clamp(.1rem, 1vh, .6rem) 0;
+}
+.scroll-cue { font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; }
+
+/* ---------- 2. Welcome ---------- */
+.shloka {
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.2rem, 5.2vw, 1.65rem);
+  line-height: 1.6;
+}
+
+/* ---------- 3. Save the date ---------- */
+.date-title { font-size: clamp(2.1rem, 8.5vw, 3.1rem); line-height: 1.12; }
+.heart-label { font-size: clamp(.58rem, 2.7vw, .82rem); letter-spacing: .14em; text-transform: uppercase; }
+.heart .heart-value { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.5rem, 7.8vw, 3rem); line-height: 1.15; }
+.date-instruction { font-weight: 600; font-size: clamp(1.35rem, 5.6vw, 2rem); line-height: 1.35; }
+.date-closing {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.2rem, 4.6vw, 1.45rem);
+  line-height: 1.5;
+}
+
+/* ---------- 4. Countdown ---------- */
+.count-num { font-size: clamp(2rem, 9.6vw, 3.1rem); line-height: 1.15; }
+.count-unit { font-size: clamp(.55rem, 2.5vw, .72rem); letter-spacing: .12em; text-transform: uppercase; }
+.countdown-caption { font-size: .8rem; letter-spacing: .03em; }
+
+/* ---------- 5. Celebrations ---------- */
+.event-media h3 { font-size: clamp(1.65rem, 7.4vw, 2.3rem); line-height: 1.12; }
+.event-meta li { font-size: .88rem; }
+.event-note { font-size: .78rem; }
+.event-line { font-size: clamp(1.25rem, 4.9vw, 1.4rem); line-height: 1.5; }
+.btn { font-size: .74rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+
+/* ---------- 6. Hashtag and closing ---------- */
+.hashtag-pill { font-size: clamp(1rem, 5vw, 1.3rem); letter-spacing: .04em; }
+.toast { font-size: .85rem; }
+.signoff-script {
+  margin-top: var(--sp-6);
+  font-family: var(--font-script);
+  font-size: clamp(2.1rem, 9vw, 2.8rem);
+  line-height: 1.3;
+  color: var(--gold-soft);
+}
+.closing-names { font-size: clamp(2.5rem, 10.5vw, 3.8rem); line-height: 1.12; }
+.closing-names small { font-family: var(--font-script); font-weight: 400; font-size: .85em; }
+
+/* ---------- Plain fallback (no JavaScript) ---------- */
+.fallback-names span { font-family: var(--font-script); font-weight: 400; font-size: 1.8rem; }

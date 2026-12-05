@@ -1,0 +1,54 @@
+/* Design tokens: Royal Emerald & Champagne */
+:root {
+  /* Colours */
+  --emerald-900: #08342A;
+  --emerald-700: #0F4D3F;
+  --emerald-500: #1F6F5A;
+  --gold: #C6A15B;        /* borders, ornaments, text on dark only */
+  --gold-soft: #E3CB93;
+  --gold-ink: #6B4F17;    /* gold-toned text on light backgrounds */
+  --ivory: #FBF6EA;
+  --champagne: #F1E6CC;
+  --parchment: #EBD7A9;
+  --ink: #2B2620;
+  --ink-muted: #5C5448;
+
+  /* Fonts */
+  --font-display: "Rozha One", "Noto Serif Devanagari", "Nirmala UI", serif;
+  --font-body: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif;
+  --font-mantra: "Tiro Devanagari Hindi", "Noto Serif Devanagari", "Nirmala UI", serif;
+
+  /* Type scale */
+  --fs-sm: .875rem;
+  --fs-base: 1rem;
+  --fs-lead: 1.125rem;
+  --fs-h2: clamp(1.9rem, 7vw, 3rem);
+  --lh-display: 1.4;
+  --lh-body: 1.75;
+
+  /* Spacing (4px base) */
+  --sp-1: .25rem;
+  --sp-2: .5rem;
+  --sp-3: .75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+  --sp-24: 6rem;
+
+  /* Shape and depth */
+  --radius-card: 1rem;
+  --radius-media: .75rem;
+  --radius-pill: 999px;
+  --border-gold: 1px solid rgb(198 161 91 / .55);
+  --shadow-card: 0 12px 32px -16px rgb(8 52 42 / .3);
+  --ease: cubic-bezier(.22, .8, .3, 1);
+
+  /* Sizes */
+  --header-h: 64px;
+  --tap-min: 44px;
+  --fab-size: 52px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}

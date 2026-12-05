@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- ==============================================================
+       WHATSAPP PREVIEW (English / Delhi invitation)
+       WhatsApp does not run JavaScript, so these lines are written
+       here and NOT in config.js.
+       If your website address is different, replace every
+       https://akanksha-weds-anmol.vercel.app/
+       After changing the picture, change ?v=1 to ?v=2 (and so on).
+       ============================================================== -->
+  <title>Wedding Invitation — Dr. Akanksha &amp; Anmol | 15th January 2027, New Delhi</title>
+  <meta name="description" content="You're cordially invited to celebrate the wedding of Dr. Akanksha &amp; Anmol. Reception &amp; Phere at Lavanya Grand, Mayapuri, New Delhi.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Wedding Invitation — Dr. Akanksha &amp; Anmol | 15th January 2027, New Delhi">
+  <meta property="og:description" content="You're cordially invited to celebrate with us. Reception &amp; Phere at Lavanya Grand, Mayapuri, New Delhi.">
+  <meta property="og:url" content="https://akanksha-weds-anmol.vercel.app/">
+  <meta property="og:image" content="https://akanksha-weds-anmol.vercel.app/assets/og-image.jpg?v=1">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wedding invitation of Dr. Akanksha and Anmol, 15th January 2027, New Delhi">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- ======================= END PREVIEW ========================== -->
+
+  <!-- Asks search engines not to list this family invitation. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#08342A">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500&display=swap">
+
+  <!-- Shared design system, then English typography on top -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/english.css">
+
+  <script>
+    /* "js" switches on the interactive layout. If the scripts fail to load
+       or crash, it is removed again and the plain fallback is shown. */
+    document.documentElement.classList.add('js');
+    window.addEventListener('load', function () {
+      if (!window.__inviteReady) document.documentElement.classList.remove('js', 'is-locked');
+    });
+  </script>
+
+  <!-- This page's content first, then the scripts -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/render.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/scratch.js"></script>
+  <script defer src="js/countdown.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/intro.js"></script>
+</head>
+<body>
+
+  <!-- Shown only if JavaScript is unavailable -->
+  <div class="fallback">
+    <p class="mantra" lang="sa">॥ ओ३म् ॥</p>
+    <p lang="sa">॥ ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात् ॥</p>
+    <p>Wedding Invitation</p>
+    <p class="fallback-names">Dr. Akanksha<br><span>weds</span><br>Anmol</p>
+    <p>15th January 2027<br>Lavanya Grand, Mayapuri, New Delhi</p>
+    <p>To see the full invitation, please open this link in Chrome or Safari.</p>
+  </div>
+
+  <!-- ===== Envelope intro ===== -->
+  <div class="intro" id="intro">
+    <span class="corner corner--tl" aria-hidden="true"></span>
+    <span class="corner corner--tr" aria-hidden="true"></span>
+    <span class="corner corner--bl" aria-hidden="true"></span>
+    <span class="corner corner--br" aria-hidden="true"></span>
+
+    <button type="button" class="envelope" id="envelope" data-aria="text.intro.open">
+      <span class="env-back"></span>
+      <span class="env-card">
+        <span class="env-card-sub" data-text="text.home.subtitle"></span>
+        <span class="env-card-name" data-text="couple.bride.name"></span>
+        <span class="env-card-and" data-text="couple.connector"></span>
+        <span class="env-card-name" data-text="couple.groom.name"></span>
+      </span>
+      <svg class="env-pocket" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
+        <path class="env-pocket-fill" d="M0 0 L150 108 L300 0 V200 H0 Z"/>
+        <path class="env-pocket-line" d="M0 0 L150 108 L300 0 M0 200 L150 108 L300 200"/>
+      </svg>
+      <span class="env-flap"></span>
+      <span class="env-seal" aria-hidden="true"><span data-text="couple.monogram.0"></span><i>❀</i><span data-text="couple.monogram.1"></span></span>
+    </button>
+    <p class="intro-hint" data-text="text.intro.hint"></p>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#home">
+        <span data-text="couple.monogram.0"></span><i aria-hidden="true">❀</i><span data-text="couple.monogram.1"></span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList" data-aria="text.ui.menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList"></ul>
+    </nav>
+  </header>
+
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- 1. Home -->
+    <section id="home" class="hero" aria-labelledby="home-title">
+      <span class="corner corner--tl" aria-hidden="true"></span>
+      <span class="corner corner--tr" aria-hidden="true"></span>
+      <span class="mandala" aria-hidden="true"></span>
+
+      <div class="hero-inner">
+        <p class="hero-om reveal" lang="sa" data-text="text.home.om"></p>
+        <p class="hero-gayatri reveal" lang="sa" data-text="text.home.gayatri"></p>
+        <p class="eyebrow reveal" data-text="text.home.subtitle"></p>
+        <h1 class="hero-names" id="home-title">
+          <span class="hero-person reveal">
+            <span class="hero-name" data-text="couple.bride.name"></span>
+            <span class="hero-parents"><span data-text="couple.bride.relation"></span> <span data-text="couple.bride.parents"></span></span>
+          </span>
+          <span class="hero-and reveal" data-text="couple.connector"></span>
+          <span class="hero-person reveal">
+            <span class="hero-name" data-text="couple.groom.name"></span>
+            <span class="hero-parents"><span data-text="couple.groom.relation"></span> <span data-text="couple.groom.parents"></span></span>
+          </span>
+        </h1>
+        <span class="divider reveal" aria-hidden="true"></span>
+      </div>
+
+      <a class="scroll-cue" href="#welcome">
+        <span data-text="text.home.scroll"></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- 2. Welcome -->
+    <section id="welcome" class="section section--dark" aria-labelledby="welcome-title">
+      <div class="wrap wrap--text">
+        <p class="ganesh-mantra reveal" lang="sa" data-text="text.welcome.invocation"></p>
+        <img class="ganesh reveal" src="assets/svg/ganesh.svg" width="132" height="145" alt="Lord Ganesh">
+        <p class="shloka reveal" data-text="text.welcome.shloka"></p>
+        <span class="divider reveal" aria-hidden="true"></span>
+        <h2 class="title reveal" id="welcome-title" data-text="text.welcome.title"></h2>
+        <p class="lead reveal" data-text="text.welcome.message"></p>
+      </div>
+    </section>
+
+    <!-- 3. Save the date -->
+    <section id="date" class="section section--parchment" aria-labelledby="date-title">
+      <div class="wrap">
+        <h2 class="date-title reveal" id="date-title" data-text="text.date.title"></h2>
+        <div class="hearts reveal" id="hearts"></div>
+        <p class="date-instruction reveal" data-text="text.date.instruction"></p>
+        <p class="date-closing reveal" data-text="text.date.closing"></p>
+        <p class="sr-only" id="dateAnnounce" role="status"></p>
+      </div>
+    </section>
+
+    <!-- 4. Countdown -->
+    <section id="countdown" class="section section--soft" aria-labelledby="countdown-title">
+      <div class="wrap wrap--text">
+        <p class="eyebrow reveal" data-text="text.countdown.eyebrow"></p>
+        <h2 class="title reveal" id="countdown-title" data-text="text.countdown.title"></h2>
+        <span class="divider reveal" aria-hidden="true"></span>
+        <div class="countdown reveal" id="countdownGrid">
+          <div class="count-card"><span class="count-num" data-unit="days">–</span><span class="count-unit" data-text="text.countdown.units.days"></span></div>
+          <div class="count-card"><span class="count-num" data-unit="hours">–</span><span class="count-unit" data-text="text.countdown.units.hours"></span></div>
+          <div class="count-card"><span class="count-num" data-unit="minutes">–</span><span class="count-unit" data-text="text.countdown.units.minutes"></span></div>
+          <div class="count-card"><span class="count-num" data-unit="seconds">–</span><span class="count-unit" data-text="text.countdown.units.seconds"></span></div>
+        </div>
+        <p class="countdown-message" id="countdownMessage" role="status" hidden></p>
+        <p class="countdown-caption reveal" id="countdownCaption"></p>
+      </div>
+    </section>
+
+    <!-- 5. Celebrations -->
+    <section id="celebrations" class="section" aria-labelledby="celebrations-title">
+      <div class="wrap">
+        <h2 class="title reveal" id="celebrations-title" data-text="text.celebrations.title"></h2>
+        <span class="divider reveal" aria-hidden="true"></span>
+        <p class="section-intro reveal" data-text="text.celebrations.intro"></p>
+        <div class="events" id="events"></div>
+      </div>
+    </section>
+
+    <!-- 6. Hashtag -->
+    <section id="hashtag" class="section section--soft" aria-labelledby="hashtag-title">
+      <div class="wrap wrap--text">
+        <h2 class="title reveal" id="hashtag-title" data-text="text.hashtag.title"></h2>
+        <span class="divider reveal" aria-hidden="true"></span>
+        <button type="button" class="hashtag-pill reveal" id="hashtagPill"></button>
+        <p class="section-intro reveal" data-text="text.hashtag.instruction"></p>
+      </div>
+    </section>
+
+    <!-- Closing (part of the Hashtag tab) -->
+    <section id="closing" class="section section--dark closing" aria-labelledby="closing-title">
+      <span class="corner corner--tl" aria-hidden="true"></span>
+      <span class="corner corner--tr" aria-hidden="true"></span>
+      <div class="wrap wrap--text">
+        <h2 class="title reveal" id="closing-title" data-text="text.family.title"></h2>
+        <span class="divider reveal" aria-hidden="true"></span>
+        <p class="lead reveal" data-text="text.family.message"></p>
+        <p class="signoff-script reveal" data-text="text.family.signoff"></p>
+
+        <footer class="closing-footer reveal">
+          <p class="closing-names"><span data-text="couple.bride.name"></span> <small data-text="couple.connector"></small> <span data-text="couple.groom.name"></span></p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Floating buttons ===== -->
+  <div class="fabs">
+    <button type="button" class="fab" id="shareBtn" data-aria="text.ui.share">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>
+    </button>
+    <button type="button" class="fab fab--music" id="musicBtn" aria-pressed="false">
+      <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11"/></svg>
+      <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9.5l5 5M22 9.5l-5 5"/></svg>
+    </button>
+  </div>
+  <audio id="bgm" loop preload="metadata"></audio>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <canvas class="sparkles" id="sparkles" aria-hidden="true"></canvas>
+</body>
+</html>
